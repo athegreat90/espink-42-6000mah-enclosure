@@ -1,0 +1,10 @@
+.venv/
+.cache/
+build/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+references/original/*.3mf
+references/hardware/*
+!references/hardware/measurements.md
+dist/*.zip

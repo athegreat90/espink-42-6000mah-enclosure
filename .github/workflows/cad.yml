@@ -1,0 +1,66 @@
+name: CAD validation
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - 'feature/**'
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cad-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e
+        with:
+          version: '0.13.9'
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - name: Install native CAD
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends openscad fonts-dejavu-core
+          ./scripts/setup-cloud.sh
+      - name: Check tagged version
+        if: github.ref_type == 'tag'
+        run: test "$GITHUB_REF_NAME" = "v$(cat VERSION)"
+      - name: Verify the manufacturer reference
+        run: |
+          ./scripts/download-references.sh --original-only
+          .venv/bin/python -m scripts.inspect-reference
+      - name: Lint, generate, validate and render
+        run: |
+          .venv/bin/ruff check cad scripts tests
+          .venv/bin/ruff format --check cad scripts tests
+          .venv/bin/python -m scripts.generate-models
+          .venv/bin/python -m scripts.validate-models
+          .venv/bin/python -m pytest -q
+          .venv/bin/python -m scripts.generate-renders
+      - name: Verify optional P2S slicing
+        if: vars.ENABLE_ORCA == 'true'
+        env:
+          CAD_ENVIRONMENT: ${{ vars.CAD_ENVIRONMENT }}
+        run: .venv/bin/python -m scripts.slice-models --balanced-only
+      - name: Build and verify ZIP
+        run: .venv/bin/python -m scripts.package-release
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: espink-cad-${{ github.run_id }}
+          if-no-files-found: error
+          path: |
+            dist/*.zip
+            dist/*.zip.sha256

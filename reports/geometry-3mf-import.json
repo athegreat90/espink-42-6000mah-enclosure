@@ -1,0 +1,118 @@
+{
+  "assembly": [
+    {
+      "name": "front",
+      "extents_mm": [
+        110.0,
+        108.0,
+        28.0
+      ]
+    },
+    {
+      "name": "cover",
+      "extents_mm": [
+        110.0,
+        108.0,
+        4.25
+      ]
+    },
+    {
+      "name": "tray",
+      "extents_mm": [
+        68.0999755859375,
+        98.0999755859375,
+        14.79999828338623
+      ]
+    },
+    {
+      "name": "retainer",
+      "extents_mm": [
+        8.0,
+        12.299999237060547,
+        2.3999996185302734
+      ]
+    },
+    {
+      "name": "retainer",
+      "extents_mm": [
+        8.0,
+        12.299999237060547,
+        2.3999996185302734
+      ]
+    },
+    {
+      "name": "retainer",
+      "extents_mm": [
+        7.999998092651367,
+        12.299999237060547,
+        2.3999996185302734
+      ]
+    },
+    {
+      "name": "retainer",
+      "extents_mm": [
+        7.999998092651367,
+        12.299999237060547,
+        2.3999996185302734
+      ]
+    }
+  ],
+  "coupons": [
+    {
+      "name": "Battery_Clearance_Coupon",
+      "extents_mm": [
+        68.0999755859375,
+        98.0999755859375,
+        4.0
+      ]
+    },
+    {
+      "name": "Battery_Dummy",
+      "extents_mm": [
+        60.0,
+        90.0,
+        9.0
+      ]
+    },
+    {
+      "name": "USB_C_Coupon",
+      "extents_mm": [
+        26.0,
+        12.120002746582031,
+        20.0
+      ]
+    },
+    {
+      "name": "Fastener_Coupon",
+      "extents_mm": [
+        28.0,
+        8.0,
+        6.0
+      ]
+    },
+    {
+      "name": "Cover_Tongue_Coupon",
+      "extents_mm": [
+        18.0,
+        8.0,
+        4.0
+      ]
+    },
+    {
+      "name": "Screen_Coupon",
+      "extents_mm": [
+        14.0,
+        11.5,
+        3.3781943321228027
+      ]
+    },
+    {
+      "name": "Cover_Slot_Coupon",
+      "extents_mm": [
+        18.0,
+        6.0,
+        3.34999942779541
+      ]
+    }
+  ]
+}

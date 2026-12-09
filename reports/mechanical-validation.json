@@ -1,0 +1,439 @@
+{
+  "assembled_extents_mm": [
+    110,
+    108,
+    30.5
+  ],
+  "battery_envelope_mm": [
+    90.0,
+    60.0,
+    9.0
+  ],
+  "nominal_cell_pocket_mm": [
+    65,
+    95,
+    12.8
+  ],
+  "nominal_cell_xy_clearance_per_side_mm": [
+    2.5,
+    2.5
+  ],
+  "nominal_cell_to_lid_mm": 4.2,
+  "tray_capture_free_play_mm": 0.4,
+  "cover_nominal_radial_gap_mm": 0.35,
+  "cover_tongue_depth_mm": 1.75,
+  "board_top_to_separator_underside_mm": 2.2515,
+  "wall_probe_mm": {
+    "side": 2.5,
+    "front": 2.15,
+    "rear": 2.5,
+    "separator": 2.0
+  },
+  "shelf_seating_contact_probe_mm3": [
+    6.48001,
+    6.48001,
+    6.48001,
+    6.48001,
+    4.80217,
+    4.80217
+  ],
+  "blocked_air_probe_mm3": {
+    "bottom_-1.5": 0.0,
+    "bottom_-0.5": 0.0,
+    "bottom_0.5": 0.0,
+    "bottom_1.5": 0.0,
+    "right_-1": 0.0,
+    "right_0": 0.0,
+    "right_1": 0.0
+  },
+  "occupied_envelope_interference_mm3": {
+    "front/tray": 0.0,
+    "front/cover": 0.0,
+    "tray/cover": 0.0,
+    "front/glass": 0.0,
+    "front/pcb": 0.0,
+    "front/usb_metal": 0.0,
+    "front/usb_plug": 0.0,
+    "front/sensor": 0.0,
+    "front/ribbon": 0.0,
+    "front/battery_leads": 0.0,
+    "front/battery_insertion": 0.0,
+    "tray/battery": 0.0,
+    "tray/battery_insertion": 0.0,
+    "tray/jst": 0.0,
+    "tray/battery_leads": 0.0,
+    "tray/ribbon": 0.0,
+    "cover/battery": 0.0,
+    "battery/estimated_antenna": 0.0,
+    "tray/estimated_antenna": 0.0,
+    "clip1/glass": 0.0,
+    "clip1/pcb": 0.0,
+    "clip1/battery": 0.0,
+    "clip1/front": 0.0,
+    "clip1/tray": 0.0,
+    "clip2/glass": 0.0,
+    "clip2/pcb": 0.0,
+    "clip2/battery": 0.0,
+    "clip2/front": 0.0,
+    "clip2/tray": 0.0,
+    "clip3/glass": 0.0,
+    "clip3/pcb": 0.0,
+    "clip3/battery": 0.0,
+    "clip3/front": 0.0,
+    "clip3/tray": 0.0,
+    "clip4/glass": 0.0,
+    "clip4/pcb": 0.0,
+    "clip4/battery": 0.0,
+    "clip4/front": 0.0,
+    "clip4/tray": 0.0
+  },
+  "fastener_keepout_interference_mm3": {
+    "-51/-49/battery": 0.0,
+    "-51/-49/antenna": 0.0,
+    "-51/49/battery": 0.0,
+    "-51/49/antenna": 0.0,
+    "51/-49/battery": 0.0,
+    "51/-49/antenna": 0.0,
+    "51/49/battery": 0.0,
+    "51/49/antenna": 0.0
+  },
+  "meshes": {
+    "front": {
+      "extents_mm": [
+        110.0,
+        108.0,
+        28.0
+      ],
+      "bounds_mm": [
+        [
+          -55.0,
+          -54.0,
+          0.0
+        ],
+        [
+          55.0,
+          54.0,
+          28.0
+        ]
+      ],
+      "volume_mm3": 44968.75409,
+      "faces": 5108,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "cover": {
+      "extents_mm": [
+        110.0,
+        108.0,
+        4.25
+      ],
+      "bounds_mm": [
+        [
+          -55.0,
+          -54.0,
+          0.0
+        ],
+        [
+          55.0,
+          54.0,
+          4.25
+        ]
+      ],
+      "volume_mm3": 29892.07338,
+      "faces": 1116,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "tray": {
+      "extents_mm": [
+        68.09998,
+        98.09998,
+        14.8
+      ],
+      "bounds_mm": [
+        [
+          -18.04999,
+          -49.04999,
+          0.0
+        ],
+        [
+          50.04999,
+          49.04999,
+          14.8
+        ]
+      ],
+      "volume_mm3": 18598.90275,
+      "faces": 824,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "stand": {
+      "extents_mm": [
+        68.0,
+        57.0,
+        23.0
+      ],
+      "bounds_mm": [
+        [
+          -34.0,
+          -25.0,
+          0.0
+        ],
+        [
+          34.0,
+          32.0,
+          23.0
+        ]
+      ],
+      "volume_mm3": 18104.1409,
+      "faces": 52,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "retainer": {
+      "extents_mm": [
+        8.0,
+        12.3,
+        2.4
+      ],
+      "bounds_mm": [
+        [
+          -4.0,
+          -3.3,
+          0.0
+        ],
+        [
+          4.0,
+          9.0,
+          2.4
+        ]
+      ],
+      "volume_mm3": 220.35272,
+      "faces": 208,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "dummy": {
+      "extents_mm": [
+        60.0,
+        90.0,
+        9.0
+      ],
+      "bounds_mm": [
+        [
+          -30.0,
+          -45.0,
+          0.0
+        ],
+        [
+          30.0,
+          45.0,
+          9.0
+        ]
+      ],
+      "volume_mm3": 8662.20731,
+      "faces": 1732,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "screen_coupon": {
+      "extents_mm": [
+        14.0,
+        11.5,
+        3.37819
+      ],
+      "bounds_mm": [
+        [
+          -48.5,
+          31.0,
+          0.0
+        ],
+        [
+          -34.5,
+          42.5,
+          3.37819
+        ]
+      ],
+      "volume_mm3": 217.063,
+      "faces": 72,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "usb_coupon": {
+      "extents_mm": [
+        26.0,
+        12.12,
+        20.0
+      ],
+      "bounds_mm": [
+        [
+          -36.45,
+          -54.0,
+          0.0
+        ],
+        [
+          -10.45,
+          -41.88,
+          20.0
+        ]
+      ],
+      "volume_mm3": 1407.19671,
+      "faces": 460,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "fastener_coupon": {
+      "extents_mm": [
+        28.0,
+        8.0,
+        6.0
+      ],
+      "bounds_mm": [
+        [
+          -14.0,
+          -4.0,
+          0.0
+        ],
+        [
+          14.0,
+          4.0,
+          6.0
+        ]
+      ],
+      "volume_mm3": 1264.99084,
+      "faces": 780,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "tongue_coupon": {
+      "extents_mm": [
+        18.0,
+        8.0,
+        4.0
+      ],
+      "bounds_mm": [
+        [
+          -9.0,
+          -4.0,
+          0.0
+        ],
+        [
+          9.0,
+          4.0,
+          4.0
+        ]
+      ],
+      "volume_mm3": 484.92,
+      "faces": 28,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "slot_coupon": {
+      "extents_mm": [
+        18.0,
+        6.0,
+        3.35
+      ],
+      "bounds_mm": [
+        [
+          -9.0,
+          -3.0,
+          0.0
+        ],
+        [
+          9.0,
+          3.0,
+          3.35
+        ]
+      ],
+      "volume_mm3": 217.5999,
+      "faces": 28,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    },
+    "battery_coupon": {
+      "extents_mm": [
+        68.09998,
+        98.09998,
+        4.0
+      ],
+      "bounds_mm": [
+        [
+          -34.04999,
+          -49.04999,
+          0.0
+        ],
+        [
+          34.04999,
+          49.04999,
+          4.0
+        ]
+      ],
+      "volume_mm3": 2417.11013,
+      "faces": 840,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "shells": 1,
+      "manifold": true,
+      "nonadjacent_intersections": 0
+    }
+  },
+  "failures": []
+}

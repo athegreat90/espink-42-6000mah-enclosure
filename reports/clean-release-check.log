@@ -1,0 +1,39 @@
+references/original/ESPink-42_case_v3.3mf.Wf7qGP: OK
+references/original/ESPink-42_case_v3.3mf: OK
+Using CPython 3.12.14 interpreter at: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12
+Creating virtual environment at: .venv
+Resolved 21 packages in 1ms
+Installed 20 packages in 67ms
+ + attrs==26.1.0
+ + defusedxml==0.7.1
+ + iniconfig==2.3.1
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + lxml==6.2.1
+ + manifold3d==4.0.0
+ + numpy==2.5.5
+ + packaging==26.4
+ + pillow==13.0.0
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==9.2.0
+ + referencing==0.37.0
+ + rpds-py==2026.9.1
+ + ruff==0.17.6
+ + scipy==1.18.1
+ + shapely==2.2.0
+ + trimesh==5.2.3
+ + typing-extensions==4.16.0
+OpenSCAD version 2021.01
+Python 3.12.14
+All checks passed!
+13 files already formatted
+Original enclosure fingerprint, transforms and aperture sections verified
+Generated 12 printable STL files and eight geometry-only 3MF files
+Passed mesh and mechanical checks for 12 parts and coupons
+.........                                                                [100%]
+9 passed in 4.94s
+Generated 14 CAD-derived PNGs
+balanced [(11137.338, 116.8248, 140)]
+ESPink_42_6000mAh_Enclosure_v0.1.0.zip · 82 verified files · SHA-256 66f2ef2f4e0e667989e5939439fbf5bba77be3f3a65d6329968738819be1a0ab
+ESPink_42_6000mAh_Enclosure_v0.1.0.zip: OK
