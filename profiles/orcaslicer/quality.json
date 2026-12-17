@@ -1,0 +1,5 @@
+{
+  "efficient": {"layer-height": 0.24, "wall-loops": 3, "top-shell-layers": 5, "bottom-shell-layers": 5, "sparse-infill-density": "15%", "sparse-infill-pattern": "gyroid"},
+  "balanced": {"layer-height": 0.20, "wall-loops": 4, "top-shell-layers": 5, "bottom-shell-layers": 5, "sparse-infill-density": "20%", "sparse-infill-pattern": "gyroid"},
+  "premium": {"layer-height": 0.16, "wall-loops": 4, "top-shell-layers": 5, "bottom-shell-layers": 5, "sparse-infill-density": "25%", "sparse-infill-pattern": "gyroid"}
+}

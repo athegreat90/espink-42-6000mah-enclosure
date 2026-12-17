@@ -1,0 +1,459 @@
+{
+  "efficient": {
+    "settings": {
+      "printer_model": "Bambu Lab P2S",
+      "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "curr_bed_type": "Textured PEI Plate",
+      "filament_settings_id": [
+        "Bambu PETG Matte @BBL P2S 0.4 nozzle"
+      ],
+      "filament_type": [
+        "PETG"
+      ],
+      "print_settings_id": "0.20mm Standard @BBL P2S",
+      "post_process": [],
+      "enable_support": "0",
+      "filament_colour": [
+        "#1C1C1C"
+      ],
+      "layer_height": "0.24",
+      "wall_loops": "3",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "5",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "gyroid"
+    },
+    "warnings": [],
+    "plates": [
+      {
+        "plate": 1,
+        "time_s": 10172.425,
+        "filament_g": 118.5322,
+        "filament_m": 35.971,
+        "layers": 117,
+        "support_g": 0,
+        "bridge_g": 4.1946,
+        "overhang_wall_g": 0.0019,
+        "preset_cost_per_kg": 13.99,
+        "estimated_cost_preset_currency": 1.66,
+        "objects": [
+          {
+            "name": "ESPink_42_6000_Main_Enclosure.stl",
+            "instance": 0,
+            "volume": 38462.608,
+            "weight": 52.6938,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Rear_Cover.stl",
+            "instance": 0,
+            "volume": 27713.133,
+            "weight": 37.967,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Battery_Separator.stl",
+            "instance": 0,
+            "volume": 18245.738,
+            "weight": 24.9967,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_1.stl",
+            "instance": 0,
+            "volume": 197.474,
+            "weight": 0.2705,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_2.stl",
+            "instance": 0,
+            "volume": 197.474,
+            "weight": 0.2705,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_3.stl",
+            "instance": 0,
+            "volume": 197.474,
+            "weight": 0.2705,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_4.stl",
+            "instance": 0,
+            "volume": 197.474,
+            "weight": 0.2705,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "balanced": {
+    "settings": {
+      "printer_model": "Bambu Lab P2S",
+      "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "curr_bed_type": "Textured PEI Plate",
+      "filament_settings_id": [
+        "Bambu PETG Matte @BBL P2S 0.4 nozzle"
+      ],
+      "filament_type": [
+        "PETG"
+      ],
+      "print_settings_id": "0.20mm Standard @BBL P2S",
+      "post_process": [],
+      "enable_support": "0",
+      "filament_colour": [
+        "#1C1C1C"
+      ],
+      "layer_height": "0.2",
+      "wall_loops": "4",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "5",
+      "sparse_infill_density": "20%",
+      "sparse_infill_pattern": "gyroid"
+    },
+    "warnings": [],
+    "plates": [
+      {
+        "plate": 1,
+        "time_s": 11142.096,
+        "filament_g": 116.8248,
+        "filament_m": 35.453,
+        "layers": 140,
+        "support_g": 0,
+        "bridge_g": 6.0082,
+        "overhang_wall_g": 0.0013,
+        "preset_cost_per_kg": 13.99,
+        "estimated_cost_preset_currency": 1.63,
+        "objects": [
+          {
+            "name": "ESPink_42_6000_Main_Enclosure.stl",
+            "instance": 0,
+            "volume": 40344.048,
+            "weight": 55.2713,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Rear_Cover.stl",
+            "instance": 0,
+            "volume": 25187.478,
+            "weight": 34.5068,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Battery_Separator.stl",
+            "instance": 0,
+            "volume": 17642.613,
+            "weight": 24.1704,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_1.stl",
+            "instance": 0,
+            "volume": 197.743,
+            "weight": 0.2709,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_2.stl",
+            "instance": 0,
+            "volume": 197.743,
+            "weight": 0.2709,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_3.stl",
+            "instance": 0,
+            "volume": 197.743,
+            "weight": 0.2709,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_4.stl",
+            "instance": 0,
+            "volume": 197.743,
+            "weight": 0.2709,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "premium": {
+    "settings": {
+      "printer_model": "Bambu Lab P2S",
+      "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "curr_bed_type": "Textured PEI Plate",
+      "filament_settings_id": [
+        "Bambu PETG Matte @BBL P2S 0.4 nozzle"
+      ],
+      "filament_type": [
+        "PETG"
+      ],
+      "print_settings_id": "0.20mm Standard @BBL P2S",
+      "post_process": [],
+      "enable_support": "0",
+      "filament_colour": [
+        "#1C1C1C"
+      ],
+      "layer_height": "0.16",
+      "wall_loops": "4",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "5",
+      "sparse_infill_density": "25%",
+      "sparse_infill_pattern": "gyroid"
+    },
+    "warnings": [],
+    "plates": [
+      {
+        "plate": 1,
+        "time_s": 12224.127,
+        "filament_g": 116.631,
+        "filament_m": 35.394,
+        "layers": 175,
+        "support_g": 0,
+        "bridge_g": 4.1496,
+        "overhang_wall_g": 0.001,
+        "preset_cost_per_kg": 13.99,
+        "estimated_cost_preset_currency": 1.63,
+        "objects": [
+          {
+            "name": "ESPink_42_6000_Main_Enclosure.stl",
+            "instance": 0,
+            "volume": 40375.815,
+            "weight": 55.3149,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Rear_Cover.stl",
+            "instance": 0,
+            "volume": 25110.706,
+            "weight": 34.4017,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Battery_Separator.stl",
+            "instance": 0,
+            "volume": 17525.866,
+            "weight": 24.0104,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_1.stl",
+            "instance": 0,
+            "volume": 202.815,
+            "weight": 0.2779,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_2.stl",
+            "instance": 0,
+            "volume": 202.815,
+            "weight": 0.2779,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_3.stl",
+            "instance": 0,
+            "volume": 202.815,
+            "weight": 0.2779,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "PCB_Retainer_4.stl",
+            "instance": 0,
+            "volume": 202.815,
+            "weight": 0.2779,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "coupons": {
+    "settings": {
+      "printer_model": "Bambu Lab P2S",
+      "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "curr_bed_type": "Textured PEI Plate",
+      "filament_settings_id": [
+        "Bambu PETG Matte @BBL P2S 0.4 nozzle"
+      ],
+      "filament_type": [
+        "PETG"
+      ],
+      "print_settings_id": "0.20mm Standard @BBL P2S",
+      "post_process": [],
+      "enable_support": "0",
+      "filament_colour": [
+        "#1C1C1C"
+      ],
+      "layer_height": "0.2",
+      "wall_loops": "4",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "5",
+      "sparse_infill_density": "20%",
+      "sparse_infill_pattern": "gyroid"
+    },
+    "warnings": [],
+    "plates": [
+      {
+        "plate": 1,
+        "time_s": 3218.723,
+        "filament_g": 18.1736,
+        "filament_m": 5.515,
+        "layers": 100,
+        "support_g": 0,
+        "bridge_g": 0.0666,
+        "overhang_wall_g": 0.0012,
+        "preset_cost_per_kg": 13.99,
+        "estimated_cost_preset_currency": 0.25,
+        "objects": [
+          {
+            "name": "ESPink_42_6000_Battery_Clearance_Coupon.stl",
+            "instance": 0,
+            "volume": 2193.656,
+            "weight": 3.0053,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Battery_Dummy.stl",
+            "instance": 0,
+            "volume": 7577.214,
+            "weight": 10.3808,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_USB_C_Coupon.stl",
+            "instance": 0,
+            "volume": 1284.347,
+            "weight": 1.7596,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Fastener_Coupon.stl",
+            "instance": 0,
+            "volume": 1150.436,
+            "weight": 1.5761,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Cover_Tongue_Coupon.stl",
+            "instance": 0,
+            "volume": 447.912,
+            "weight": 0.6136,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Screen_Coupon.stl",
+            "instance": 0,
+            "volume": 200.193,
+            "weight": 0.2743,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          },
+          {
+            "name": "ESPink_42_6000_Cover_Slot_Coupon.stl",
+            "instance": 0,
+            "volume": 202.86,
+            "weight": 0.2779,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "stand": {
+    "settings": {
+      "printer_model": "Bambu Lab P2S",
+      "printer_settings_id": "Bambu Lab P2S 0.4 nozzle",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "curr_bed_type": "Textured PEI Plate",
+      "filament_settings_id": [
+        "Bambu PETG Matte @BBL P2S 0.4 nozzle"
+      ],
+      "filament_type": [
+        "PETG"
+      ],
+      "print_settings_id": "0.20mm Standard @BBL P2S",
+      "post_process": [],
+      "enable_support": "0",
+      "filament_colour": [
+        "#1C1C1C"
+      ],
+      "layer_height": "0.2",
+      "wall_loops": "4",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "5",
+      "sparse_infill_density": "20%",
+      "sparse_infill_pattern": "gyroid"
+    },
+    "warnings": [],
+    "plates": [
+      {
+        "plate": 1,
+        "time_s": 3091.032,
+        "filament_g": 19.0351,
+        "filament_m": 5.777,
+        "layers": 114,
+        "support_g": 0,
+        "bridge_g": 1.3263,
+        "overhang_wall_g": 0,
+        "preset_cost_per_kg": 13.99,
+        "estimated_cost_preset_currency": 0.27,
+        "objects": [
+          {
+            "name": "ESPink_42_6000_Desktop_Stand.stl",
+            "instance": 0,
+            "volume": 13355.328,
+            "weight": 18.2968,
+            "support_volume": 0.0,
+            "support_weight": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

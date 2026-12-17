@@ -1,0 +1,24 @@
+# Hardware and interface measurements
+
+All design and measured dimensions are in millimeters. The assembly coordinate system is +X to the viewer's right, +Y toward the top of the display and +Z from the front face toward the rear lid. PCB STEP coordinates were aligned to the reconstructed glass and USB features using the register in `cad/parameters/hardware.json`. This register is estimated and requires confirmation on the user's actual v3.1 assembly.
+
+| Datum | Value and status |
+|---|---|
+| ESPink v3.1 retail assembly | Manufacturer lists approximately 92 × 88 × 9.1 with ESP32-S3, USB-C and SHT40. |
+| PCB and populated envelope from v3.1 STEP | PCB substrate bounds X −45.72…48.26, Y −0.23…81.661, Z 0…1.53. Full supplied assembly bounds X −46.742…48.28, Y −0.895…81.6614, Z −1.31604…7.0825. Measured from the manufacturer's solid model. The PCB maximum Z is 10.5485 when registered in prototype coordinates. |
+| Monochrome Good Display GDEQ042T81 | Manufacturer drawing gives 91.0 ±0.1 × 77.0 ±0.1 glass, 1.126 ±0.1 thickness, 84.8 × 63.6 active area, 400 × 300 pixels, 18.5 ±0.3 flex projection and 95.5 overall unfolded height including flex. Design placement is registered to the aperture and STEP. |
+| Original aperture | Measured front face 85.534 × 65.582, throat 84.534 × 64.582, center approximately (0, 5.5045). A 0.5 mm taper per side replicates the original envelope. Verify visibility and glass edge support on the actual module. |
+| Original 3MF front and rear | Mesh objects 5 and 3. Front local extents 95.840 × 87.191 × 9.802. Rear local extents 95.840 × 87.191 × 8.102. Local meshes centered for separate print placements. [Build transforms and sections](../../reports/original-measurements.json) |
+| Original attachment details | Mesh detents occur at X ±32.92 near the lower edge and ±36.92 near the upper edge. The datum positions are retained in X for the screw-down PCB edge retainers. Rear snap features are replaced with a four-screw system. No board drill pattern was assumed. |
+| USB-C J4 | CPL center (−23.50, −0.23), lower side. Original opening center X −23.45, original section 9.40 × 3.40. Port metal envelope measured from STEP and registered individually. Cable-housing test envelope 16.4 × 15.3 × 7.4 is a design reference. Verify shell reach with intended plugs. |
+| Controls and auxiliary cutouts | Original left three openings have measured Y center 14.6045, 23.0545 and 32.4045. Separate left switch at Y −27.753 and bottom reset at X −41.021. Ports on unused edges are closed on the new design. The original right utility opening's function was not verified. |
+| Original vents | Front lower-right six-hole cluster and rear corner cluster were seen in the mesh. The board CPL locates SHT40 at (41.28, 2.56), corresponding to nominal enclosure (41.28, −38.6623). The design vents through the lower and right edges in this area. |
+| Original battery space | The original rear mesh has a shallow interior and snap features. The manufacturer product support reply says the product was designed for a 5 mm 503759 cell. The new tray is dimensioned separately for the 906090. |
+| JST-PH | Board footprint S2B-PH-SM4, CPL center (2.79, 30.99). Connector height reaches STEP Z 7.0825. Schematic calls pin 1 V_BATT and pin 2 GND. Battery lead polarity and connector fit require direct verification with the exact cable before mating. |
+| LiPo 906090 | Manufacturer lists 90 × 60 × 9 body, 6,000 mAh, 3.7 V nominal, 4.2 V charge voltage, 22.2 Wh, 100 mm JST-PH 2.0 lead, 1.2 A standard charge, 2 A connector ceiling and internal overcharge, over-discharge and short-circuit protection. Body tolerances, terminal tab shape and lead exit need measurement. |
+| Module antenna | CPL IC1 at (−33.02, 33.02), rotation 90°. The STEP module footprint extends X −45.775…−20.275, and its metal shield starts near X −38.925. The inferred antenna end is toward the left edge. The model extends an estimated clearance around that end to X −24. RF coupling and clearance require actual testing. |
+| Cable routing and retention | JST lead path, cover capture, cable-body envelope and PCB edge-retainer pad locations are engineering references. Compare against exact wire exit, screen pressure limits, PCB components and temperature before service. |
+
+The board schematic identifies TP4054 with R5 = 1 kΩ and annotates approximately 0.5 A. The battery vendor's standard charging current is 1.2 A. These facts do not validate charge termination, GPIO behavior, polarity, charger temperature, USB source behavior, or equipment compliance with this cell. The board listing recommends the smaller 503759. Qualification of 906090 electrical operation requires separate confirmation and instrumented testing. Battery protection is not a substitute for charger validation.
+
+[Hardware provenance and downloads](../sources.md) · [Mechanical check results](../../reports/mechanical-validation.json)

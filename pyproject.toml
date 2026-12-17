@@ -1,0 +1,19 @@
+[project]
+name = "espink-42-6000mah-enclosure"
+version = "0.1.0"
+description = "CAD and mesh validation for mechanical 3D printing"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.5.5", "scipy==1.18.1", "trimesh==5.2.3", "manifold3d==4.0.0", "shapely==2.2.0", "pillow==13.0.0",
+  "lxml==6.2.1", "defusedxml==0.7.1", "pytest==9.2.0", "ruff==0.17.6", "jsonschema==4.26.0", "packaging==26.4",
+]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*-*.py" = ["N999"]

@@ -1,0 +1,17 @@
+{
+  "server": "OpenSCAD MCP Server",
+  "protocol": "2025-11-25",
+  "transport": "stdio, standalone project-local client",
+  "discovered_tool_count": 12,
+  "tools_called": [
+    "check_openscad",
+    "export_model"
+  ],
+  "openscad_version": "2021.01",
+  "independent_battery_envelope_mm": [
+    90.0,
+    60.0,
+    9.0
+  ],
+  "watertight": true
+}
